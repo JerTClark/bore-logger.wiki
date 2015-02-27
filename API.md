@@ -91,7 +91,8 @@ Two of the configurable attributes of the $ionicPopup that can be called from th
 
 Let's you provide a placeholder for the input element of the $ionicPopup. It's highly recommended to provide this if the $ionicPopup is going to be used from within the bisonModalTemplate.
 
-    Example:
+Example:
+
     <bison-form-button-panel bison-form-controller="bisonGenInfoForm"
                                      bison-modal-values="getModalValues()"
                                      bison-submit="submitGeneralInfo()"
