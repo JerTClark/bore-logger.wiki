@@ -90,3 +90,21 @@ Two of the configurable attributes of the $ionicPopup that can be called from th
 **@bisonPopupPlaceholder**
 
 Let's you provide a placeholder for the input element of the $ionicPopup. It's highly recommended to provide this if the $ionicPopup is going to be used from within the bisonModalTemplate.
+
+    Example:
+    <bison-form-button-panel bison-form-controller="bisonGenInfoForm"
+                                     bison-modal-values="getModalValues()"
+                                     bison-submit="submitGeneralInfo()"
+                                     bison-modal-title="Locates"
+                                     bison-top-button-text="Locates"
+                                     bison-bottom-button-text="Cancel"
+                                     bison-modal-button-text="Record"
+                                     bison-bottom-modal-button-text="Crossing"
+                                     bison-modal-description="This list confirms your entries so far"
+                                     bison-modal-type="{{typeHeader}}"
+                                     bison-modal-template="locates-modal.html"
+                                     bison-modal-on-click="recordLocate(value)"
+                                     bison-on-cancel="onCancel()"
+                                     bison-popup-title="Crossing"
+                                     bison-popup-subtitle="Enter utility or natural crossing"
+                                     bison-popup-placeholder="Crossing"></bison-form-button-panel>
