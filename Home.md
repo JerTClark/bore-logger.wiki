@@ -1,5 +1,7 @@
-bisonFormButtonPanel (a directive)
-============================
+bisonFormButtonPanel
+====================
+(a directive)
+
 Shows an ionList (type="list inset") with a single ionItem containing two buttons: a "top" button and a "bottom" button.
 *It is restricted to use as an element and cannot be used as a container.*
 
