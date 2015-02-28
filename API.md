@@ -48,7 +48,7 @@ The text for the directive's bottom button. If this value is not supplied, the b
 **@bisonModalTemplate**
 
 (used in the $ionicModal)
-The template for the $ionicModal. This directive's controller function enable's use of $scope models such as bisonModalTitle, bisonModalDescription, bisonModalType, bisonModalValues, bisonModalButtonText, bisonBottomModalButtonText, bisonModalOnClose, as well as the ability to fade and fadeToggle any element with the id of "content" by $scope methods toggleContent() and fadeContent() (useful to maximize display available).
+The template for the $ionicModal. This directive's controller function enable's use of $scope models such as bisonModalTitle, bisonModalDescription, bisonModalType, bisonModalValues, bisonModalButtonText, bisonBottomModalButtonText, bisonModalOnClose, as well as the ability to fade and fadeToggle any element with the class of "bisonHide" by $scope methods toggleContent() and fadeContent() (useful to maximize display available).
 The $ionicPopup can only be triggered from the modal template, so if you want to use it, be sure to include an ngClick pointing to the $scope method popup(). This is to leave the directives buttons available for other purposes if need be.
 
 **@bisonModalTitle**
